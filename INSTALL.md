@@ -5,7 +5,7 @@ The project has two equivalent delivery formats:
 - `PROMPT.md` works with any model that accepts persistent or system instructions.
 - `SKILL.md` works with agents that support the Agent Skills format.
 
-You do not need native skill support to use `/consult`.
+You do not need native skill support to use `/consult`. Before a consequential audit, see [recommended models and reasoning effort](README.md#recommended-model-and-effort).
 
 ## ChatGPT
 
