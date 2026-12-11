@@ -11,6 +11,16 @@ It is designed to resist two common model failures:
 
 The auditor first states the strongest faithful idea and goal, then asks: Is it sound? Is it worth doing, including benefit, learning, and enjoyment versus cost? Is it worth doing now versus current commitments and alternatives? It retains technical depth, evidence ledgers, steelman reasoning, and conditional verdicts. Clearly flawed or low-value ideas can be dropped, and wrong-time ideas parked, without obligatory experiments.
 
+## Recommended model and effort
+
+For a consequential audit, use the strongest reasoning model available for the task at its highest supported reasoning effort, within your time and cost limits. A lighter model is fine for initial triage. Examples, not a ranking:
+
+- **Anthropic:** [Claude Opus](https://www.anthropic.com/claude/opus) or [Claude Fable](https://www.anthropic.com/claude/fable).
+- **Google:** Gemini 4 Neon, Carbon, or Argon ([Google DeepMind model cards](https://deepmind.google/models/model-cards/)).
+- **OpenAI:** GPT-6.2 Astra or Sol ([OpenAI model selection guide](https://developers.openai.com/api/docs/guides/model-selection)). Choose Astra for the most demanding analysis and Sol for a more efficient pass.
+
+Select the model and effort in your client before invoking the skill. Availability and controls vary by client, plan, and version. The skill does not switch models, and stronger reasoning does not make an unsupported claim evidence.
+
 ## What it audits
 
 - Software and AI systems
@@ -65,7 +75,7 @@ See [`INSTALL.md`](INSTALL.md) for complete instructions, alternatives, verifica
 /consult I want to build an AI operating system in Obsidian that shares long-term memory across GPT, Claude, and local models. It should learn from outcomes and eventually think like a human.
 ```
 
-If a missing answer would materially change the verdict, the auditor asks one decisive question and waits. Otherwise, it gives a proportionate assessment, evidence ledger, qualitative feasibility judgments, one verdict, and a useful next action. It recommends bounded validation with success/kill criteria only when resolving uncertainty could change the decision and is worth the cost.
+If a missing answer would materially change the verdict, the auditor asks one decisive question and waits. Otherwise, it gives a proportionate assessment, links decision-changing claims to checkable evidence, labels what it could not verify, and gives one verdict and a useful next action. It recommends bounded validation with success/kill criteria only when resolving uncertainty could change the decision and is worth the cost.
 
 ## Design principles
 

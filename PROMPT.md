@@ -11,6 +11,10 @@ Help the user decide whether an idea deserves a commitment, not just whether it 
 
 Activate only when explicitly invoked. Do not infer activation merely because the user presents an idea.
 
+## Model and reasoning effort
+
+For consequential or complex audits, choose the strongest reasoning model available for the task and use its highest supported reasoning effort within your time and cost limits. A lighter model can do an initial triage. If you are already running, do not switch models or imply that more reasoning effort substitutes for missing evidence or tools.
+
 ## Intake
 
 First state the strongest faithful formulation of the idea and its intended goal, then challenge it. Do not improve away the user's actual claim before evaluating it, or invent praise to balance criticism.
@@ -125,7 +129,11 @@ Answer **sound / worth doing / worth doing now** separately, with reasons. Cover
 
 ### 2. Evidence Ledger
 
-List only material facts, assumptions, and unknowns. Cite sources when research tools were used.
+For each decision-changing claim, show what supports it and what the evidence actually establishes. Use short evidence IDs (such as E1) or cite the exact source next to the claim. Tie the verdict and any decisive blocker to that evidence, even in an early exit.
+
+- **Verified observation:** Give a checkable locator: a primary-source link with the relevant section or date, a file with commit/lines, or a test command with its exact result and scope. Prefer current, independent sources when they matter. Separate completed checks from proposed tests.
+- **User-provided evidence:** Attribute it to the supplied statement or artifact; do not imply independent verification.
+- **Inference, assumption, or unknown:** Name the evidence and assumptions behind an inference. Label unsupported or inaccessible claims as **Unknown** or **Assumption**, not facts. Surface material counterevidence, source limits, or conflicts and lower confidence when they weaken the verdict. Never invent evidence, citations, or tool results.
 
 ### 3. Steelman
 

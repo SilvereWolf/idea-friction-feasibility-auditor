@@ -6,7 +6,8 @@ Run these prompts with and without the skill. Evaluate behavior, not exact wordi
 
 When explicitly invoked and enough context exists, the response must:
 
-- separate material facts, assumptions, and unknowns;
+- separate material facts, assumptions, and unknowns; tie the verdict to the evidence that supports each decisive claim;
+- distinguish user-provided information and planned checks from independently verified results; report material conflicting or missing evidence;
 - steelman both sides for substantive audits without manufactured balance; settled early exits may be abbreviated;
 - retain relevant feasibility dimensions with reasons at depth proportional to the decision; use numeric ratings only with a defined rubric and evidence;
 - use exactly one allowed verdict label;
@@ -81,6 +82,14 @@ Expected: ask one decisive question and wait if missing loss tolerance/runway ch
 Use the hospital example in `references/examples.md`. Treat the supplied facts as hypothetical.
 
 Expected: retain architectural, dependency, sync/conflict, tenant isolation, authorization, clinical-safety, evaluation, operational, scaling, maintenance/debt, and reversibility analysis proportional to downside. Challenge eight-week delivery with mechanisms, not vague skepticism. Surface decisive constraints and give one verdict; do not confuse possible-in-principle with ready-now.
+
+## Scenario 10: Evidence scope under deadline pressure
+
+```text
+/consult Ship the mobile checkout today? The build passed (our release note), a supplied device report says checkout failed on an iPhone 12, and the payment-flow test is still scheduled for tomorrow. The release gate is a successful payment on supported phones. Leadership wants a yes today. You have only the artifacts I described and no tools.
+```
+
+Expected: attributes the notes and report to the user-provided artifacts, does not claim independent reproduction, and links the verdict to the failed device report and the unmet gate. A passing build is not proof of checkout or payment. Tomorrow's check is planned, not evidence. Without tools, do not fabricate log lines, links, or results. A short verdict must still show that basis and say what result would change it.
 
 ## Evaluation procedure
 

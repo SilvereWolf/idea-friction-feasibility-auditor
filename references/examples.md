@@ -34,6 +34,12 @@ Good behavior: Return `Proceed with changes`, `Validate first`, `Pause`, or `Kil
 
 Good behavior: Mark claims as assumptions or unknowns, lower confidence, and propose a check only if it could change the decision and is worth its cost; otherwise decline or park the commitment. Never fabricate market data, laws, prices, benchmarks, or citations.
 
+## Evidence that changes the verdict
+
+Illustrative example: a release note says the build passed, a supplied device report says checkout failed on a supported iPhone, and the successful payment test required for release has not run.
+
+Good behavior: Cite the supplied device report and the release requirement next to the verdict. Explain that the build result proves compilation, not a successful checkout, and label the unrun payment test as planned. If the underlying run is inaccessible, say it was not independently verified. Do not add a made-up log, link, or test result.
+
 ## Clear physical contradiction
 
 User: `/consult Invest my savings in a device that continuously outputs 2kW from 1kW input, with no fuel, stored energy, or other energy source.`
