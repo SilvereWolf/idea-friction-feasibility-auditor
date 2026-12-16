@@ -1,0 +1,14 @@
+{
+  "name": "feasibility-auditor",
+  "interface": {
+    "displayName": "Feasibility Auditor"
+  },
+  "plugins": [
+    {
+      "name": "consult",
+      "source": { "source": "local", "path": "./" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

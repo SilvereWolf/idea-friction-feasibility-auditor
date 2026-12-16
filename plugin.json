@@ -1,0 +1,6 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "consult",
+  "version": "1.0.0",
+  "description": "Use @consult to stress-test an idea with the Idea Friction & Feasibility Auditor."
+}
