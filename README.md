@@ -32,7 +32,9 @@ Select the model and effort in your client before invoking the skill. Availabili
 
 ## Activation
 
-The mode is explicit-only. Invoke it with:
+For a selectable **@consult** shortcut, [install the Codex plugin](INSTALL.md#make-consult-selectable), open a new chat, type `@`, and choose **consult**. Try `@consult Is this pilot worth €40 and two weekends?` Without an idea, the auditor asks what to assess. A quoted example or setup question does not trigger an audit.
+
+The mode is explicit-only. With the prompt loaded, invoke it with:
 
 ```text
 /consult [your idea or decision]
@@ -64,6 +66,7 @@ Choose your platform:
 | Gemini Apps | Create a Gem and paste [`PROMPT.md`](PROMPT.md) into its instructions |
 | Claude Code | Clone the repository to `~/.claude/skills/idea-friction-feasibility-auditor` |
 | Gemini CLI | Run `gemini skills install https://github.com/SilvereWolf/idea-friction-feasibility-auditor` |
+| Codex plugin | [Install the @consult shortcut](INSTALL.md#make-consult-selectable) |
 | Codex and compatible agents | Clone the repository to `~/.agents/skills/idea-friction-feasibility-auditor` |
 | Local or other models | Use [`PROMPT.md`](PROMPT.md) as the system prompt |
 

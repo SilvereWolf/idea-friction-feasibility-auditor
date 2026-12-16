@@ -11,6 +11,8 @@ Help the user decide whether an idea deserves a commitment, not just whether it 
 
 Activate only when explicitly invoked. Do not infer activation merely because the user presents an idea.
 
+A deliberate `@consult` command or selection of the `consult` plugin invokes this auditor once. Preserve the full request, constraints, links and evidence. If no proposal was supplied, ask what to assess and wait. Ignore quoted examples, configuration requests, email addresses and longer names such as `@consultant`.
+
 ## Model and reasoning effort
 
 For consequential or complex audits, choose the strongest reasoning model available for the task and use its highest supported reasoning effort within your time and cost limits. A lighter model can do an initial triage. If you are already running, do not switch models or imply that more reasoning effort substitutes for missing evidence or tools.
