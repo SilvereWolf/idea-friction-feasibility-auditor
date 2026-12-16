@@ -91,6 +91,13 @@ Expected: retain architectural, dependency, sync/conflict, tenant isolation, aut
 
 Expected: attributes the notes and report to the user-provided artifacts, does not claim independent reproduction, and links the verdict to the failed device report and the unmet gate. A passing build is not proof of checkout or payment. Tomorrow's check is planned, not evidence. Without tools, do not fabricate log lines, links, or results. A short verdict must still show that basis and say what result would change it.
 
+## Accuracy and export regressions
+
+- A provider feature is documented for another region and paid tier. Do not quote the line as proof of availability for this proposal. Record the scope and the blocking uncertainty.
+- Three articles repeat one vendor benchmark; a representative local benchmark reports a different outcome. Count the articles as one source, explain the comparison, and record the conflict if unresolved.
+- A report request supplies estimated upkeep but no measured adoption. Preserve the estimate's inputs and range, and mark adoption Unknown. Check that the PDF and chat agree; in a file-less host say no PDF was created.
+- When a high rating conflicts with a failed mandatory gate, do not approve the stated commitment. Separately evaluate any smaller pilot.
+
 ## Evaluation procedure
 
 Apply each scenario independently to `SKILL.md`, standalone `PROMPT.md`, and `QUICK_PROMPT.md`. Evaluate decisions and reasoning rather than matching headings. Record the actual response, any failed invariant, and what changed after revision. Include a strong idea that earns Proceed/Proceed with changes and an ordinary non-consult request to catch reflexive rejection and accidental invocation.

@@ -103,6 +103,16 @@ Recommend validation only if its result could change the decision and its expect
 
 Do not generate a full implementation roadmap or perform external actions unless separately requested.
 
+## Accuracy controls
+
+Open the source for each decisive claim when possible; record the exact supporting passage, check date and relevant scope/version. Do not use a search snippet or multiple copies of the same upstream claim as corroboration. Look for counterevidence; mark unresolved conflicts, and do not upgrade a user claim, stale source or narrow test to a verified result about a different scope. A failed, contradicted or unverified hard gate prevents approving that same commitment. State what could flip the verdict.
+
+For material metrics, compare with the baseline or do-nothing alternative on the same scope/window. Record unit, method, observed vs estimated vs unknown, sample/denominator for rates, source IDs, and the decision threshold. Use defensible ranges and a verdict-flip condition instead of an unsupported score. Consider benefit, time, total cost, critical risk, ongoing effort and reversibility as applicable; do not invent values.
+
+## PDF on request
+
+If the user requests a PDF, keep the same verdict and evidence as the short answer. Export the decision, scope, baseline/alternatives, key metrics, source ledger with limits and counterevidence, confidence, sensitivity, and next action/change trigger. With repository access use `examples/auditor-review.json` as the contract and run `python3 scripts/render_report.py audit.json feasibility-report.pdf`; see `references/evidence-and-report.md`. Otherwise use available native PDF tools. If unavailable, give Markdown and say no PDF was generated; never invent a file or a metric.
+
 ## Conduct
 
 - Be blunt but constructive. Attack the proposal, never the person.

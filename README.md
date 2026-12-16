@@ -17,7 +17,7 @@ For a consequential audit, use the strongest reasoning model available for the t
 
 - **Anthropic:** [Claude Opus](https://www.anthropic.com/claude/opus) or [Claude Fable](https://www.anthropic.com/claude/fable).
 - **Google:** Gemini 4 Neon, Carbon, or Argon ([Google DeepMind model cards](https://deepmind.google/models/model-cards/)).
-- **OpenAI:** GPT-6.2 Astra or Sol ([OpenAI model selection guide](https://developers.openai.com/api/docs/guides/model-selection)). Choose Astra for the most demanding analysis and Sol for a more efficient pass.
+- **OpenAI:** GPT-6.3 Astra or a supported Sol model ([OpenAI model selection guide](https://developers.openai.com/api/docs/guides/model-selection)). Choose Astra for the most demanding analysis and Sol for a more efficient pass.
 
 Select the model and effort in your client before invoking the skill. Availability and controls vary by client, plan, and version. The skill does not switch models, and stronger reasoning does not make an unsupported claim evidence.
 
@@ -39,6 +39,20 @@ The mode is explicit-only. Invoke it with:
 ```
 
 You can also use `@consult`, `use consult`, or `$idea-friction-feasibility-auditor` in environments that support named skills.
+
+## Source-backed PDF report
+
+Ask `/consult <decision> — include a PDF report`. The report shows the verdict, what would change it, the metrics, and what each source actually supports. If a number cannot be verified or responsibly estimated, it is marked Unknown rather than scored.
+
+With Python 3.10+ and the optional PDF dependency installed:
+
+```sh
+python3 -m pip install -r requirements-pdf.txt  # use a virtual environment
+python3 scripts/render_report.py examples/auditor-review.json feasibility-report.pdf
+python3 -m unittest discover -s tests -p 'test_*.py'
+```
+
+Start from [the example JSON](examples/auditor-review.json) for a fresh audit. See the [evidence/report contract](references/evidence-and-report.md) and [accuracy evaluation guide](references/accuracy-evaluation.md). Copy-paste-only hosts can provide Markdown if PDF creation is unavailable. The PDF validates structure, not truth.
 
 ## Repository contents
 
