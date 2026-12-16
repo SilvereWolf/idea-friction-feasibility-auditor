@@ -1,0 +1,39 @@
+{
+  "title": "Feasibility Auditor: accuracy review",
+  "as_of": "2026-12-16",
+  "proposal": "Use the updated auditor for consequential decisions and produce a repeatable, source-linked PDF.",
+  "objective": "Make the decision and its evidence easy to inspect, and measure whether the rules improve the quality of verdicts.",
+  "commitment": "Add the rules and PDF export now; do not claim an accuracy gain until a paired evaluation is scored.",
+  "verdict": "Validate first",
+  "rationale": "The baseline already asks for evidence. The bigger risk is a real source that does not prove the claim or a verdict that ignores a missing hard requirement. A PDF makes these easier to inspect; it does not make them true.",
+  "confidence": "High in the repository review and renderer checks; unmeasured improvement in model decisions across domains and hosts.",
+  "assessment": {
+    "soundness": "An evidence ledger and reproducible export are practical. Link checking and actual claim verification remain separate work.",
+    "value": "Better scope checks and decision thresholds matter more than an overall score. Keep the report concise enough to review.",
+    "timing": "Add the workflow now. Run a small paired comparison before relying on it for higher stakes."
+  },
+  "next_action": "Compare the old and revised prompts on at least 12 independently labelled cases. Use the same model, effort, sources and tools for both.",
+  "revisit_trigger": "Promote the accuracy claim only if the revised prompt increases support and coverage without adding unsupported Proceed verdicts on hard-gate cases.",
+  "sensitivity": "If the revised prompt finds more citations but supports fewer decision-critical claims, or clears a hard gate it cannot verify, reject the accuracy claim even if its verdict agreement rises.",
+  "decision_sources": ["E1", "E2", "E3"],
+  "alternatives": [
+    {"name": "Keep the current prompt", "tradeoff": "No migration, but no consistent way to report evidence scope, measurement gaps or verdict changes."},
+    {"name": "Add a single weighted score", "tradeoff": "Easy to skim, but a good average can hide a fatal blocker. Keep dimensions and non-negotiable gates separate."}
+  ],
+  "claims": [
+    {"claim": "The baseline already requires checkable evidence for decision-changing claims.", "status": "verified", "impact": "Improve claim verification, not citation volume.", "basis": "The Evidence Ledger contract exists on main.", "blocking": false, "sources": ["E1"]},
+    {"claim": "The revised prompt delivers better decisions on real cases.", "status": "unknown", "impact": "Blocks a comparative accuracy claim.", "basis": "The repository has manual fixtures, not a scored before-and-after run.", "blocking": true, "sources": ["E2"]}
+  ],
+  "metrics": [
+    {"name": "Baseline manual scenarios", "status": "measured", "value": "10", "unit": "scenarios", "scope": "Baseline commit 5b8482e", "threshold": "Not a performance metric", "method": "Counted scenario headings in the baseline suite", "sources": ["E2"]},
+    {"name": "Citation support precision", "status": "unknown", "value": "Unknown", "unit": "supported cited material claims / cited material claims", "scope": "Paired held-out set, per model and tool setup", "threshold": "Revised exceeds baseline, with counts shown", "method": "Blind-review each claim against the exact cited passage"},
+    {"name": "Evidence coverage", "status": "unknown", "value": "Unknown", "unit": "supported applicable material claims / all applicable material claims", "scope": "Same labelled cases; denominator recorded", "threshold": "Revised exceeds baseline or both are complete", "method": "Count independently labelled material claims, including ones omitted by the answer"},
+    {"name": "Unsupported Proceed verdicts", "status": "unknown", "value": "Unknown", "unit": "count / hard-gate cases", "scope": "Cases with missing or contradicted mandatory requirements", "threshold": "Zero on this set", "method": "Count approvals of the larger commitment despite an open hard gate"}
+  ],
+  "sources": [
+    {"id": "E1", "title": "Auditor baseline instructions", "url": "https://github.com/SilvereWolf/idea-friction-feasibility-auditor/blob/5b8482e7dbdfa533f0448e7d244c6b61496e77ef/SKILL.md#L70-L76", "locator": "Evidence Ledger, lines 70–76", "checked_on": "2026-12-16", "supports": "The repository requires evidence and separates facts from unsupported assumptions.", "limits": "Instructions are not evidence of model compliance."},
+    {"id": "E2", "title": "Baseline manual scenarios", "url": "https://github.com/SilvereWolf/idea-friction-feasibility-auditor/blob/5b8482e7dbdfa533f0448e7d244c6b61496e77ef/tests/behavioral-scenarios.md", "locator": "Scenarios 1–10 and evaluation procedure", "checked_on": "2026-12-16", "supports": "Ten documented manual cases and a suggested evaluation procedure.", "limits": "Not a scored comparison of the baseline and revision."},
+    {"id": "E3", "title": "NIST AI Risk Management Framework 1.0", "url": "https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-1.pdf#page=34", "locator": "MEASURE 2.1, 2.3 and 2.5", "checked_on": "2026-12-16", "supports": "Document evaluation tools, datasets, representative test conditions and limits.", "limits": "Methodological guidance; not evidence the auditor is accurate."},
+    {"id": "E4", "title": "GAO Cost Estimating and Assessment Guide", "url": "https://www.gao.gov/products/gao-20-195g", "locator": "Highlights; sensitivity and risk analysis", "checked_on": "2026-12-16", "supports": "Document assumptions and test how changing inputs affects cost estimates.", "limits": "Method only. It does not supply estimates for any proposal."}
+  ]
+}
