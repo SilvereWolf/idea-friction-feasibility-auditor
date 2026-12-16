@@ -1,0 +1,11 @@
+{
+  "sources": [
+    {"id":"E1","locator":"Synthetic trial, run 4","scope":"One offline check and three example rows"},
+    {"id":"E2","locator":"Synthetic trial, run 5","scope":"Another run returned incomplete records"}
+  ],
+  "claims": [
+    {"id":"C1","kind":"verified","statement":"Run 4 completed on three rows.","supports":["E1"]},
+    {"id":"C2","kind":"inference","statement":"The method may work for similar records.","supports":["E1"],"counters":["E2"]},
+    {"id":"C3","kind":"unknown","statement":"Performance on a full database remains unknown.","supports":[]}
+  ]
+}
